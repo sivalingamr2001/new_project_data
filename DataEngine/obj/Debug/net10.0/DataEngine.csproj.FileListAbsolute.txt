@@ -1,0 +1,23 @@
+C:/Sivalingam's/My Project/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.deps.json
+C:/Sivalingam's/My Project/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.dll
+C:/Sivalingam's/My Project/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.pdb
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.GeneratedMSBuildEditorConfig.editorconfig
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.AssemblyInfoInputs.cache
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.AssemblyInfo.cs
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.csproj.CoreCompileInputs.cache
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.dll
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/refint/DataEngine.dll
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.pdb
+C:/Sivalingam's/My Project/DataEngine/DataEngine/obj/Debug/net10.0/ref/DataEngine.dll
+/Users/sivalingam/Desktop/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.deps.json
+/Users/sivalingam/Desktop/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.dll
+/Users/sivalingam/Desktop/DataEngine/DataEngine/bin/Debug/net10.0/DataEngine.pdb
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.csproj.AssemblyReference.cache
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.AssemblyInfoInputs.cache
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.AssemblyInfo.cs
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.csproj.CoreCompileInputs.cache
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.dll
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/refint/DataEngine.dll
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/DataEngine.pdb
+/Users/sivalingam/Desktop/DataEngine/DataEngine/obj/Debug/net10.0/ref/DataEngine.dll

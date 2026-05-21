@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\core\\execution\\queryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\core\\execution\\queryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\core\\validation\\queryrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\core\\validation\\queryrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\core\\security\\sqlsecurityvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\core\\security\\sqlsecurityvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\core\\registry\\queryregitryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\core\\registry\\queryregitryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\core\\execution\\executioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\core\\execution\\executioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\interfaces\\iqueryregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\interfaces\\iqueryregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\models\\querydefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\models\\querydefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\interfaces\\idbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\interfaces\\idbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\interfaces\\iqueryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\interfaces\\iqueryexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\contracts\\queryexecutionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\contracts\\queryexecutionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\dataengine\\abstraction\\contracts\\executequeryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30B4E05C-CC11-44A3-8521-B9800ECD88BA}|DataEngine\\DataEngine.csproj|solutionrelative:dataengine\\abstraction\\contracts\\executequeryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7C99FC-5919-4E06-B7B7-17940C455AB9}|Test\\Test.csproj|c:\\sivalingam\u0027s\\my project\\dataengine\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7C99FC-5919-4E06-B7B7-17940C455AB9}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QueryRegitryService.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Registry\\QueryRegitryService.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Core\\Registry\\QueryRegitryService.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Registry\\QueryRegitryService.cs",
+              "RelativeToolTip": "DataEngine\\Core\\Registry\\QueryRegitryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:46:57.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SqlSecurityValidator.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Security\\SqlSecurityValidator.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Core\\Security\\SqlSecurityValidator.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Security\\SqlSecurityValidator.cs",
+              "RelativeToolTip": "DataEngine\\Core\\Security\\SqlSecurityValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:45:01.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QueryRequestValidator.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Validation\\QueryRequestValidator.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Core\\Validation\\QueryRequestValidator.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Validation\\QueryRequestValidator.cs",
+              "RelativeToolTip": "DataEngine\\Core\\Validation\\QueryRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:44:04.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExecutionContext.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Execution\\ExecutionContext.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Core\\Execution\\ExecutionContext.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Execution\\ExecutionContext.cs",
+              "RelativeToolTip": "DataEngine\\Core\\Execution\\ExecutionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:43:33.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueryExecutor.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Execution\\QueryExecutor.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Core\\Execution\\QueryExecutor.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Core\\Execution\\QueryExecutor.cs",
+              "RelativeToolTip": "DataEngine\\Core\\Execution\\QueryExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:42:45.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Results\\Result.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Results\\Result.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Results\\Result.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Results\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:36:16.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QueryDefinition.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Models\\QueryDefinition.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Models\\QueryDefinition.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Models\\QueryDefinition.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Models\\QueryDefinition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:32:07.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IDbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Interfaces\\IDbConnectionFactory.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IDbConnectionFactory.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Interfaces\\IDbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:31:45.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IQueryRegistry.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IQueryRegistry.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Interfaces\\IQueryRegistry.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IQueryRegistry.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Interfaces\\IQueryRegistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:29:09.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IQueryExecutor.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IQueryExecutor.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Interfaces\\IQueryExecutor.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Interfaces\\IQueryExecutor.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Interfaces\\IQueryExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:24:36.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QueryExecutionResult.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Contracts\\QueryExecutionResult.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Contracts\\QueryExecutionResult.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Contracts\\QueryExecutionResult.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Contracts\\QueryExecutionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:21:39.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExecuteQueryRequest.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Contracts\\ExecuteQueryRequest.cs",
+              "RelativeDocumentMoniker": "DataEngine\\Abstraction\\Contracts\\ExecuteQueryRequest.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\DataEngine\\Abstraction\\Contracts\\ExecuteQueryRequest.cs",
+              "RelativeToolTip": "DataEngine\\Abstraction\\Contracts\\ExecuteQueryRequest.cs",
+              "ViewState": "AgIAAAAAAAAgCz2NIZMOwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:14:36.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\Test\\Program.cs",
+              "RelativeDocumentMoniker": "Test\\Program.cs",
+              "ToolTip": "C:\\Sivalingam\u0027s\\My Project\\DataEngine\\Test\\Program.cs",
+              "RelativeToolTip": "Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T14:51:11.988Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

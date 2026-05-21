@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DataEngine/DataEngine.csproj" />
+  <Project Path="Test/Test.csproj" />
+</Solution>
